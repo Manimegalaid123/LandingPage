@@ -1,0 +1,78 @@
+<html>
+    <head>
+        <style>
+  *{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+  }
+
+  .container{
+    width:80%;
+    position:relative;
+
+  }
+  .slide-container{
+    width:100%;
+  }
+   .slide-container img{
+     width:100%;
+   }
+   .next,.prev{
+    position:absolute;
+    top:50%;
+    height:35px;
+    width:20px;
+    border:none
+   }
+     .next:hover,.prev:hover{
+        background:black;
+        color:white;
+     }
+   .next{
+    right:0;
+   }
+        </style>
+           </head>
+        <body>
+            <div class="container">
+                <div class="slide-container">
+                    <div class="slide">
+                <img src="https://picsum.photos/700/300">
+                    </div>
+                     <div class="slide">
+                        <img src="https://picsum.photos/id/10/700/300">
+                    </div>
+                     <div class="slide">
+                        <img src="https://picsum.photos/700/300">
+                    </div>
+
+                </div>
+                <button class="prev" onclick="prevslide(1)"><</button>
+                       <button class="next" onclick="nextslide(1)" >></button>
+            </div>
+            <script>
+                let slide=document.getElementsByClassName('slide');
+               let index=0;
+               slideshow()
+               function prevslide(step){
+              index=(index-step+slide.length)%slide.length;
+              slideshow(index)
+               }
+                 function nextslide(step){
+              index=(index+step)%slide.length;
+                    slideshow(index)
+               }
+            function slideshow(){
+                for(i=0;i<slide.length;i++){
+                    slide[i].style.display="none"
+                    console.log(index)
+            }
+            
+               slide[index].style.display="block"
+        }
+            </script>
+        </body>
+
+ 
+</html>

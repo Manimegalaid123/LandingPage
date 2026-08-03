@@ -24,13 +24,14 @@
 body{
     font-family:Arial;
 }
-header{
-    background-image:url("Asserts/image/Hero.png");
-    background-size:cover;
-      width: 100%;
-  height: 100vh;
+header {
+  background-image: url("../Asserts/images/Hero.png");
+  background-size: cover;
+  height:100hv;
+  width:100wv;
 }
 nav{
+   
     display:flex;
      justify-content:space-between;
      padding:12px 40px;
@@ -71,7 +72,9 @@ text-decoration:underline;
 transform:translateX(7px);
 cursor:pointer;
 }
-
+.menu ul a:active{
+    color:green;
+}
 .btn{
     
     display:flex;
@@ -128,4 +131,68 @@ cursor:pointer;
     background:green;
 
 
+}
+footer{
+    background:#2A323D;
+    color:white;
+      padding:68px 146px;
+    
+}
+.footer-container{
+    display:flex;
+    justify-content:space-between;
+  
+    
+
+}
+
+
+.footer-logo img{
+     height:125px;
+}
+.footer-logo h1{
+    display:inline;
+    position:relative;
+    bottom:53px;
+    right:80px;
+}
+.footer-logo ul{
+    display:flex;
+    list-style:none;
+}
+.copyright p{
+    line-height:1.8;
+    
+
+}
+.copyright{
+    margin-left:66px;
+}
+.links ul{
+    list-style:none;
+
+}
+.links ul a{
+    text-decoration:none;
+    color:white;
+    line-height:2.2;
+    font-size:16px;
+}
+.links h2{
+    font-weight: normal;
+    margin-bottom:12px;
+}
+.form-group input{
+    width:260px;
+    padding:12px;
+    border-radius:7px;
+    font-size:16px;
+    background:#5f6164;
+    border:none;
+    
+    
+}
+
+.form-group input::placeholder{
+    color:white;
 }
